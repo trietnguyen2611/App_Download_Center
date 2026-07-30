@@ -18,7 +18,7 @@ Download_Software/
 
 ## Hướng dẫn sử dụng
 
-1. Mở trang giao diện macOS bằng cách khởi chạy trực tiếp file `MAC_APP/MAC.html` trên trình duyệt web.
+1. Mở trang giao diện dành cho macOS / Windows bằng cách khởi chạy trực tiếp file `MAC/MAC.html` hoặc `WIN/WIN.html` bằng trình duyệt web.
 2. Tìm kiếm, xem chi tiết và tải xuống các ứng dụng theo nhu cầu.
 
 
