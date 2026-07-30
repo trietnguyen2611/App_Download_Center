@@ -15,12 +15,11 @@ Download_Software/
 └── README.md             # Tài liệu hướng dẫn dự án
 ```
 
----
 
 ## Hướng dẫn sử dụng
 
 1. Mở trang giao diện macOS bằng cách khởi chạy trực tiếp file `MAC_APP/MAC.html` trên trình duyệt web.
 2. Tìm kiếm, xem chi tiết và tải xuống các ứng dụng theo nhu cầu.
 
----
+
 
