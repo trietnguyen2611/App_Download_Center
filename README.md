@@ -1,7 +1,5 @@
 # App Download Center
 
-Trung tâm tải xuống phần mềm cho các hệ điều hành **macOS** và **Windows**, được thiết kế với giao diện tối giản.
-
 ---
 
 ## Cấu trúc dự án
